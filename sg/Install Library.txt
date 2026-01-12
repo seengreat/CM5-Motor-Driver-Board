@@ -1,0 +1,6 @@
+Open the Arduino IDE and click Sketch > Include Library > Manage Libraries (alternatively: Tools > Manage Libraries...).
+Type Adafruit PWM Servo Driver into the search box.
+
+Locate the Adafruit PWM Servo Driver Library (developed by Adafruit) and click Install.
+
+This library depends on Adafruit BusIO and Adafruit I2C Device — the Library Manager will install the dependencies automatically.
